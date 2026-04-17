@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Teko-Regular;
+  src: url('./assests/Fonts/Teko-Regular.ttf');
+}
+
+@theme {
+  --font-teko: Teko-Regular, "sans-serif";
+}
